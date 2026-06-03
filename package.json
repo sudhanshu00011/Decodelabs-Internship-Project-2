@@ -1,0 +1,19 @@
+{
+  "name": "decodelabs-project2-api",
+  "version": "1.0.0",
+  "description": "Project 2: Backend API Development — DecodeLabs Industrial Training Batch 2026",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["api", "express", "backend", "decodelabs", "rest"],
+  "author": "Full Stack Intern — Batch 2026",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
