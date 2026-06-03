@@ -16,19 +16,6 @@ This API manages two resources: **Users** and **Products**.
 
 ---
 
-## ✅ Project Requirements — All Completed
-
-| Requirement | Status |
-|---|---|
-| Create API endpoints (GET) | ✅ Done |
-| Create API endpoints (POST) | ✅ Done |
-| Handle user input and responses | ✅ Done |
-| Validate basic data | ✅ Done |
-| Proper HTTP status codes | ✅ Done (200, 201, 400, 404, 409, 500) |
-| Error handling | ✅ Done |
-
----
-
 ## 📁 Project Structure
 
 ```
@@ -195,26 +182,3 @@ POST /api/users
   ]
 }
 ```
-
----
-
-## 💡 Key Concepts Applied (from DecodeLabs Training)
-
-| Concept | Where It's Used |
-|---|---|
-| **IPO Model** (Input → Process → Output) | Every route: receives request → processes it → sends response |
-| **HTTP Methods** (GET / POST) | `routes/users.js` and `routes/products.js` |
-| **RESTful Naming** | Resources are nouns: `/users`, `/products` — not `/getUsers` |
-| **The Gatekeeper Rule** | `validators/index.js` — never trust the client |
-| **Status Codes** | Correct codes for every scenario (201, 404, 409, etc.) |
-| **JSON** | All requests and responses use JSON format |
-| **Error Handling** | Global error handler in `server.js` |
-
----
-
-## 🧑‍💻 Built By
-**Full Stack Intern — DecodeLabs Batch 2026**
-Powered by DecodeLabs | Greater Lucknow, India
-
-> *"Build with Integrity. Validate Everything. Communicate Clearly. Respect the Architecture."*
-> — DecodeLabs Project 2
